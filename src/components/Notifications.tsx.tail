@@ -1,0 +1,14 @@
+{/* Clear All Confirmation Dialog */}
+      <ConfirmationDialog
+        isOpen={showClearDialog}
+        title="Clear All Notifications"
+        message={`Are you sure you want to clear all ${notifications.length} notification${notifications.length !== 1 ? 's' : ''}? This action cannot be undone.`}
+        confirmText="Clear All"
+        cancelText="Cancel"
+        confirmVariant="danger"
+        onConfirm={handleClearAll}
+        onCancel={() => setShowClearDialog(false)}
+      />
+    </div>
+  );
+}

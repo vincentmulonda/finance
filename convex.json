@@ -1,0 +1,9 @@
+{
+  "authProviders": [
+    {
+      "type": "clerk",
+      "domain": "https://gratefully-marten-5.clerk.accounts.dev"
+    }
+  ],
+  "functions": "convex"
+}
