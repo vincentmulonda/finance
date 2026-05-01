@@ -1,0 +1,1 @@
+function r(e){if(!e)return"Member";switch(e){case"sudoAccountant":return"Management";case"admin":return"Admin";case"member":default:return"Member"}}function n(e){return e||"skip"}export{r as f,n as q};
